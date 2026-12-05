@@ -243,9 +243,10 @@ main:focus { outline: none; }
 .links > li:first-child { grid-column: 1 / -1; }   /* the primary link on its own row: the other six fill 3 x 2 (2 x 3 on phones) */
 /* the poster session (author-supplied; its date and times are [data-nocheck]): one compact box under the links,
    Paris time first; the jump link opens #visit (the official listing, the reader's own time zone, the calendar file).
-   The link sits beside "Poster session · Paris Poster Hall" while the hero column has room for both (about 486 px
-   with the default font; the threshold keeps a margin), and drops under the time otherwise. On phones the date and
-   the time take a line each, and in the narrowest column the hall too, with their separators hidden, so no line ends
+   The link sits beside "Poster session · Board #P222" while the hero column has room for both (about 403 px
+   with the default font; the threshold was set for the earlier, longer "Poster session · Paris Poster Hall", about
+   486 px, so it keeps a wide margin), and drops under the time otherwise. On phones the date and
+   the time take a line each, and in the narrowest column the board too, with their separators hidden, so no line ends
    in "·" and "(Paris time)" never sits alone (the thresholds keep a margin for wider system fonts). The box and the
    link grid are 35rem wide (560 px with the default font), so they grow with a larger default font size, as the
    rem thresholds do. */
